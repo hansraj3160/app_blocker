@@ -5,16 +5,29 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#FF000000">
+
+    <!-- Indeterminate loader shown while handling network/block state -->
+    <ProgressBar
+        android:id="@+id/block_loader"
+        style="?android:attr/progressBarStyleLarge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:indeterminate="true"
+        android:layout_marginBottom="16dp"
+        android:visibility="visible" />
+
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="PUBG BLOCKED"
+        android:text="Networking issues"
         android:textColor="#FFFFFFFF"
         android:textSize="26sp" />
+
     <TextView
         android:layout_marginTop="12dp"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="This app is blocked on this device."
+        android:text="Please check your internet connection and try again."
         android:textColor="#FFFFFFFF" />
+
 </LinearLayout>

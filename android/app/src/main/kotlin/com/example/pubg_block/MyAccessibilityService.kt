@@ -9,7 +9,7 @@ class MyAccessibilityService : AccessibilityService() {
 
     // Block list
     private val blockedPackages = setOf(
-        "com.snapchat.android",
+        // "com.snapchat.android",
         "com.tencent.ig",
         "com.pubg.krmobile",
         "com.vng.pubgmobile"
